@@ -40,7 +40,6 @@ spread.
 | ![](https://img.shields.io/badge/-%20-97bbf5?style=flat-square) | [FlameWill](https://flamewill.com/) |  | ✓ |  | – |
 | ![](https://img.shields.io/badge/-%20-9c6b4e?style=flat-square) | [GitHub](https://github.com/features/actions) | ✓ | ✓ | ✓ | [SOC 2 Type II · ISO 27001](https://docs.github.com/en/enterprise-cloud@latest/admin/overview/accessing-compliance-reports-for-your-enterprise) |
 | ![](https://img.shields.io/badge/-%20-9498a0?style=flat-square) | [Groundbox](https://groundbox.dev/) | ✓ | ✓ | ✓ | [SOC 2 in progress](https://trust.groundbox.dev/) |
-| ![](https://img.shields.io/badge/-%20-f08c00?style=flat-square) | [Heaven](https://heaven.dev/) | ✓ |  |  | [SOC 2 in progress](https://heaven.dev/) |
 | ![](https://img.shields.io/badge/-%20-a9c934?style=flat-square) | [Homemade](https://homemade.dev/) | ✓ |  |  | – |
 | ![](https://img.shields.io/badge/-%20-2e9fd8?style=flat-square) | [Instabox](https://instabox.sh/) | ✓ |  | ✓ | – |
 | ![](https://img.shields.io/badge/-%20-1c32ff?style=flat-square) | [Jog](https://usejog.com/) | ✓ |  |  | – |
@@ -48,7 +47,6 @@ spread.
 | ![](https://img.shields.io/badge/-%20-2f4b7c?style=flat-square) | [Luxor](https://luxor.ai/) | ✓ |  | ✓ | [SOC 2 in progress](https://luxor.ai/company/security) |
 | ![](https://img.shields.io/badge/-%20-5f3dc4?style=flat-square) | [Monk CI](https://monkci.com/) | ✓ |  |  | [SOC 2 Type I · ISO 27001](https://monkci.com/docs/faq) |
 | ![](https://img.shields.io/badge/-%20-d6336c?style=flat-square) | [Namespace](https://namespace.so/) | ✓ |  |  | [SOC 2 Type II](https://trust.namespace.so/) |
-| ![](https://img.shields.io/badge/-%20-087f5b?style=flat-square) | [Run Cloud](https://run.cloud/) | ✓ |  |  | – |
 | ![](https://img.shields.io/badge/-%20-c2255c?style=flat-square) | [RunJob](https://runjob.eu/) | ✓ |  |  | – |
 | ![](https://img.shields.io/badge/-%20-e8590c?style=flat-square) | [Runloft](https://runloft.dev/) | ✓ |  |  | – |
 | ![](https://img.shields.io/badge/-%20-20c997?style=flat-square) | [RunsOn](https://runs-on.com/) | ✓ | ✓ |  | – |
