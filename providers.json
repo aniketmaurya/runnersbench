@@ -397,8 +397,8 @@
       "arch": "x64",
       "price_per_minute": 0.001333,
       "billing": {"increment_seconds": 1, "minimum_seconds": 60},
-      "enabled": true,
-      "notes": "heaven.dev. Ubuntu 24.04, 4 vCPU, 16 GiB, a fresh VM per job, started ahead of the job in the account's own capacity.",
+      "enabled": false,
+      "notes": "heaven.dev. Ubuntu 24.04, 4 vCPU, 16 GiB, a fresh VM per job, started ahead of the job in the account's own capacity. Parked: since 16 December no runner picks up jobs for this label, after Heaven moved to runner labels set per connected repository.",
       "pricing_source": "https://heaven.dev/pricing"
     },
     {
