@@ -22,6 +22,7 @@ import shutil
 import subprocess
 import sys
 import time
+import uuid
 from urllib.parse import urlparse
 
 TEMP = os.environ.get("RUNNER_TEMP", "/tmp")
@@ -129,8 +130,11 @@ def cached(scope, cold_path):
         result = {"image": IMAGE, "error": "the cold build job didn't finish"}
     try:
         path = fetch({})
+        # A different edit every time, as a real change would be: builders that keep layers between runs would
+        # otherwise still hold the layers built after a repeated edit, and skip the compile being timed.
         with open(os.path.join(path, "lib", "plausible_web", "router.ex"), "a") as f:
-            f.write("# edited by bench/docker.py\n")
+            f.write(f"# edited by bench/docker.py: {uuid.uuid4()}\n")
+        result["unique_edit"] = True
         seconds, log = build(path, *(["--cache-from", f"type=gha,scope={scope}{GHA_URL}"] if GHA else []))
         step = re.search(rf"^(#\d+) \[[^\]]*\] {re.escape(DEPS_STEP)}", log, re.M)
         if step and f"\n{step.group(1)} CACHED" in log:

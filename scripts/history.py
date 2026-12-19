@@ -26,6 +26,9 @@ COMPARABLE_FROM = {"cpu_single": 2, "cpu_multi": 2, "cache_save": 3, "cache_rest
 
 
 DOCKER_METRICS = {"docker_build", "docker_cached", "ci_job", "ci_cost"}
+# Before 19 December the cached build repeated the same edit, which builders that keep layers between runs could
+# have cached already; results since record that each edit is new.
+CACHED_DOCKER_METRICS = {"docker_cached", "ci_job", "ci_cost"}
 
 
 def comparable(sample, key):
@@ -35,6 +38,8 @@ def comparable(sample, key):
     if key == "download" and analyze.get(sample, "benchmarks", "download", "warmup") is None:
         return False
     if key in DOCKER_METRICS and sample["spec"].get("os") != "macos" and analyze.get(sample, "benchmarks", "docker", "cache") is None:
+        return False
+    if key in CACHED_DOCKER_METRICS and sample["spec"].get("os") != "macos" and not analyze.get(sample, "benchmarks", "docker", "unique_edit"):
         return False
     # Homebrew's sysbench doesn't do the work on Apple Silicon; the first Mac results have its numbers.
     if key in ("cpu_single", "cpu_multi") and sample["spec"].get("os") == "macos":
